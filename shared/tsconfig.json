@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "composite": true, //tells TypeScript that this project is intended to be a reusable piece of a larger, multi-project build.
+    "outDir": "./build"
+  }
+}
